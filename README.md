@@ -35,7 +35,7 @@ npm run sim -- --level 1 --runs 300   # баланс ботами
 
 - `AITUNNEL_API_KEY` или `AI_TUNNEL_API_KEY` — AI Tunnel;
 - `OPENAI_API_KEY` — любой OpenAI-совместимый `/chat/completions`;
-- необязательно `AI_MODELS`, например `gpt-6-sol`;
+- необязательно `AI_MODELS`, например `gpt-6-luna`;
 - необязательно `OPENAI_BASE_URL` или `AI_BASE_URL` для своего шлюза.
 
 Озвучка ElevenLabs (`/api/tts`, `/api/generate-audio-questions` перенесены вместе с генератором):
